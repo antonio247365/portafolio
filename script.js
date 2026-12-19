@@ -138,10 +138,10 @@
         var saludo = empresa ? ('Hola, equipo de ' + empresa + ':') : 'Hola:';
         pitch.value =
             saludo + '\n\n' +
-            'Soy Antonio, desarrollador frontend en formación, y me interesa postularme al puesto de ' + puesto + ' en modalidad remota.\n\n' +
-            'Estoy estudiando HTML, CSS y JavaScript, y armé un portafolio con 5 proyectos: Joyería Artic (tienda publicada, con carrito y pedido por WhatsApp), Café Bruma (landing responsiva para una cafetería) y una app del clima con notas guardadas y pronóstico de 7 días, además de demos interactivas que puedes probar en vivo.\n\n' +
-            ''Busco una oportunidad remota haciendo páginas web y tiendas en línea, y aportar desde el primer día con proyectos ya publicados y funcionando.Quedo atento a tus comentarios y con gusto comparto mi portafolio.\n\n' +
-        'Gracias por tu tiempo.\nAntonio';
+            'Soy Antonio, desarrollador frontend, y me interesa postularme al puesto de ' + puesto + ' en modalidad remota.\n\n' +
+            'Construyo páginas web y tiendas en línea con HTML, CSS y JavaScript. Mi portafolio tiene proyectos publicados y en vivo: Joyería Artic (tienda con carrito y pedido por WhatsApp), Café Bruma (página responsiva para una cafetería), una app del clima con notas y pronóstico de 7 días, y un visor 3D, además de demos interactivas que puedes probar.\n\n' +
+            'Busco una oportunidad remota haciendo páginas web y tiendas en línea, y aportar desde el primer día con proyectos ya publicados y funcionando. Quedo atento a tus comentarios y con gusto comparto mi portafolio.\n\n' +
+            'Gracias por tu tiempo.\nAntonio';
     }
     fEmpresa.addEventListener('input', buildPitch);
     fPuesto.addEventListener('input', buildPitch);
